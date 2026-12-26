@@ -1,0 +1,36 @@
+name: Build VideoGo Lite TV APK
+on:
+  push:
+    branches: [videogolite-tv-build]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Extract TV source
+        run: |
+          base64 --decode VideoGoTV-source.zip.b64 > VideoGoLite-TV-source.zip
+          unzip -t VideoGoLite-TV-source.zip
+          unzip -q VideoGoLite-TV-source.zip
+          chmod +x VideoGoTV/scripts/build-apk.sh
+      - name: Confirm Android SDK
+        run: |
+          echo "Android SDK: ${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+          ls "${ANDROID_SDK_ROOT:-$ANDROID_HOME}/platforms"
+          ls "${ANDROID_SDK_ROOT:-$ANDROID_HOME}/build-tools"
+      - name: Compile and verify signed TV APK
+        run: bash VideoGoTV/scripts/build-apk.sh
+      - name: Upload installable APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: VideoGoLite-TV
+          path: VideoGoTV/dist/VideoGoLite-TV.apk
+          if-no-files-found: error
+          retention-days: 14
