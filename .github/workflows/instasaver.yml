@@ -1,0 +1,41 @@
+name: Build Insta Saver shortcut
+on:
+  push:
+    branches: [instasaver-shortcut]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sign:
+    runs-on: macos-15
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate and validate shortcut
+        run: |
+          mkdir -p dist
+          python3 InstaSaver/build_shortcut.py "dist/Insta Saver.unsigned.shortcut"
+          plutil -lint "dist/Insta Saver.unsigned.shortcut"
+      - name: Sign using Apple's Shortcuts tool
+        run: |
+          set +e
+          python3 - <<'PY'
+          import subprocess, pathlib
+          out=pathlib.Path("dist")
+          try:
+              result=subprocess.run(["shortcuts","sign","--mode","anyone","--input",str(out/"Insta Saver.unsigned.shortcut"),"--output",str(out/"Insta Saver.shortcut")],capture_output=True,text=True,timeout=120)
+              log=result.stdout+result.stderr
+              signed=out/"Insta Saver.shortcut"
+              ok=result.returncode==0 and signed.exists() and signed.read_bytes()[:4]==b"AEA1"
+          except Exception as e:
+              log=str(e)
+              ok=False
+          (out/"signing-result.txt").write_text(("SIGNED" if ok else "NOT SIGNED")+"\n"+log)
+          print((out/"signing-result.txt").read_text())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: InstaSaver
+          path: dist/
+          if-no-files-found: error
+          retention-days: 7
