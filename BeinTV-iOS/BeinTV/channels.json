@@ -1,0 +1,170 @@
+[
+  {
+    "id": "builtin-1",
+    "name": "beIN Sports 1",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8",
+    "group": "beIN Sports"
+  },
+  {
+    "id": "builtin-2",
+    "name": "beIN Sports 2",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8",
+    "group": "beIN Sports"
+  },
+  {
+    "id": "builtin-3",
+    "name": "beIN Sports 3",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8",
+    "group": "beIN Sports"
+  },
+  {
+    "id": "builtin-4",
+    "name": "beIN Sports 4",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8",
+    "group": "beIN Sports"
+  },
+  {
+    "id": "builtin-5",
+    "name": "beIN Sports 5",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8",
+    "group": "beIN Sports"
+  },
+  {
+    "id": "builtin-6",
+    "name": "beIN Sports 6",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8",
+    "group": "beIN Sports"
+  },
+  {
+    "id": "builtin-7",
+    "name": "beIN Sports 7",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8",
+    "group": "beIN Sports"
+  },
+  {
+    "id": "builtin-8",
+    "name": "beIN Sports 8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8",
+    "group": "beIN Sports"
+  },
+  {
+    "id": "builtin-9",
+    "name": "beIN Sports HD",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8",
+    "group": "beIN Sports"
+  },
+  {
+    "id": "builtin-10",
+    "name": "beIN Sports English 1",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8",
+    "group": "beIN Sports"
+  },
+  {
+    "id": "builtin-11",
+    "name": "beIN Sports News",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8",
+    "group": "beIN Sports"
+  },
+  {
+    "id": "builtin-12",
+    "name": "beIN Sports 1 France",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8",
+    "group": "دولي"
+  },
+  {
+    "id": "builtin-13",
+    "name": "beIN Sports 1 Turk",
+    "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8",
+    "group": "دولي"
+  },
+  {
+    "id": "builtin-14",
+    "name": "beIN Sports 2 Turk",
+    "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8",
+    "group": "دولي"
+  },
+  {
+    "id": "builtin-15",
+    "name": "beIN Sports 3 Turk",
+    "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8",
+    "group": "دولي"
+  },
+  {
+    "id": "builtin-16",
+    "name": "beIN Sports 4 Turk",
+    "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8",
+    "group": "دولي"
+  },
+  {
+    "id": "builtin-17",
+    "name": "beIN Sports USA",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8",
+    "group": "دولي"
+  },
+  {
+    "id": "builtin-18",
+    "name": "beIN SPORTS XTRA 1",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8",
+    "group": "beIN XTRA"
+  },
+  {
+    "id": "builtin-19",
+    "name": "beIN SPORTS XTRA 2",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8",
+    "group": "beIN XTRA"
+  },
+  {
+    "id": "builtin-20",
+    "name": "beIN SPORTS XTRA 3",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8",
+    "group": "beIN XTRA"
+  },
+  {
+    "id": "builtin-21",
+    "name": "beIN SPORTS XTRA 4",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8",
+    "group": "beIN XTRA"
+  },
+  {
+    "id": "builtin-22",
+    "name": "beIN SPORTS XTRA 5",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8",
+    "group": "beIN XTRA"
+  },
+  {
+    "id": "builtin-23",
+    "name": "beIN SPORTS XTRA 6",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8",
+    "group": "beIN XTRA"
+  },
+  {
+    "id": "builtin-24",
+    "name": "beIN SPORTS XTRA 7",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8",
+    "group": "beIN XTRA"
+  },
+  {
+    "id": "builtin-25",
+    "name": "beIN SPORTS XTRA 8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8",
+    "group": "beIN XTRA"
+  },
+  {
+    "id": "builtin-26",
+    "name": "beIN SPORTS XTRA 9",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8",
+    "group": "beIN XTRA"
+  },
+  {
+    "id": "builtin-27",
+    "name": "beIN SPORTS XTRA (US)",
+    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+    "group": "beIN XTRA"
+  },
+  {
+    "id": "builtin-28",
+    "name": "beIN SPORTS XTRA Español",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+    "group": "beIN XTRA"
+  }
+]
