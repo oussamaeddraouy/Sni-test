@@ -1,0 +1,409 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		70E3B561C8C2EF9B4CF1FC97 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Browser.swift";
+			sourceTree = "<group>";
+		};
+		CEAA086255661D3F14CF844C = {
+			isa = "PBXBuildFile";
+			fileRef = "70E3B561C8C2EF9B4CF1FC97";
+		};
+		A26F6DA899CF4071C03B359E = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "BrowserScreen.swift";
+			sourceTree = "<group>";
+		};
+		35BFBC94A55CB972455ECC8A = {
+			isa = "PBXBuildFile";
+			fileRef = "A26F6DA899CF4071C03B359E";
+		};
+		7D598C629BFF201C2CCEAAC4 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "ContentBlocker.swift";
+			sourceTree = "<group>";
+		};
+		F0205DCA8C974E658585679F = {
+			isa = "PBXBuildFile";
+			fileRef = "7D598C629BFF201C2CCEAAC4";
+		};
+		51FB1A8D19B75303E01FABEA = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "DirectPlayer.swift";
+			sourceTree = "<group>";
+		};
+		C2273D400E49301FAAA7F2F9 = {
+			isa = "PBXBuildFile";
+			fileRef = "51FB1A8D19B75303E01FABEA";
+		};
+		04B90FF068AFCD7FA12A4993 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "LibraryAndSettings.swift";
+			sourceTree = "<group>";
+		};
+		CCFDC97F4A7302932E75992D = {
+			isa = "PBXBuildFile";
+			fileRef = "04B90FF068AFCD7FA12A4993";
+		};
+		26247E4759FECB66BA2E95BC = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "MainView.swift";
+			sourceTree = "<group>";
+		};
+		3FB0A0B071D8E0E74FFF7BF3 = {
+			isa = "PBXBuildFile";
+			fileRef = "26247E4759FECB66BA2E95BC";
+		};
+		23FC7F6A9FDF68D9AEE1F0C7 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "PlayerScreen.swift";
+			sourceTree = "<group>";
+		};
+		AE8ECCEBE7CEEA90101D6A31 = {
+			isa = "PBXBuildFile";
+			fileRef = "23FC7F6A9FDF68D9AEE1F0C7";
+		};
+		23FCF98BC307A61684CA3EB2 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Preferences.swift";
+			sourceTree = "<group>";
+		};
+		E51BCF0D3FC21692590AB344 = {
+			isa = "PBXBuildFile";
+			fileRef = "23FCF98BC307A61684CA3EB2";
+		};
+		558683AD6D967CF447016871 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "VideoGoLiteApp.swift";
+			sourceTree = "<group>";
+		};
+		370B0D664E3F7528F4F2A4CF = {
+			isa = "PBXBuildFile";
+			fileRef = "558683AD6D967CF447016871";
+		};
+		05529D7BAF9BE1F1AD75AA78 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "folder.assetcatalog";
+			path = "Assets.xcassets";
+			sourceTree = "<group>";
+		};
+		D0ADC22F3C046CC76298F620 = {
+			isa = "PBXBuildFile";
+			fileRef = "05529D7BAF9BE1F1AD75AA78";
+		};
+		E10958942FB9C68A7591FF72 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.json";
+			path = "ContentRules.json";
+			sourceTree = "<group>";
+		};
+		994B4F28A7B23594280251EE = {
+			isa = "PBXBuildFile";
+			fileRef = "E10958942FB9C68A7591FF72";
+		};
+		CD774F8C46B4685BA5E70E5A = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.xml";
+			path = "PrivacyInfo.xcprivacy";
+			sourceTree = "<group>";
+		};
+		FD57E9B16885BEBF76EEE08F = {
+			isa = "PBXBuildFile";
+			fileRef = "CD774F8C46B4685BA5E70E5A";
+		};
+		8873151C067A966D8A2B0623 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.plist.xml";
+			path = "Info.plist";
+			sourceTree = "<group>";
+		};
+		4A336913BC878F3EBDB852C5 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.plist.entitlements";
+			path = "VideoGoLite.entitlements";
+			sourceTree = "<group>";
+		};
+		47BB37F8CABC41E686BF7236 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.plist.strings";
+			name = "en";
+			path = "en.lproj/Localizable.strings";
+			sourceTree = "<group>";
+		};
+		93D6F73A7EF8ED4ADF82DB30 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.plist.strings";
+			name = "fr";
+			path = "fr.lproj/Localizable.strings";
+			sourceTree = "<group>";
+		};
+		B3FD62D4842E54135D9FDF6E = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.plist.strings";
+			name = "ar";
+			path = "ar.lproj/Localizable.strings";
+			sourceTree = "<group>";
+		};
+		E6FADD6F1D2EA8148EAB2FE9 = {
+			isa = "PBXVariantGroup";
+			children = (
+				"47BB37F8CABC41E686BF7236",
+				"93D6F73A7EF8ED4ADF82DB30",
+				"B3FD62D4842E54135D9FDF6E",
+			);
+			name = "Localizable.strings";
+			sourceTree = "<group>";
+		};
+		2AD14297D0783589E9830D3D = {
+			isa = "PBXBuildFile";
+			fileRef = "E6FADD6F1D2EA8148EAB2FE9";
+		};
+		A8792157CB4F27FB949C035F = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			path = "VideoGoLite.app";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		0A3E27B8CA818264D75C8D81 = {
+			isa = "PBXGroup";
+			children = (
+				"A8792157CB4F27FB949C035F",
+			);
+			name = "Products";
+			sourceTree = "<group>";
+		};
+		F810A3947224DC074E90BB0D = {
+			isa = "PBXGroup";
+			children = (
+				"70E3B561C8C2EF9B4CF1FC97",
+				"A26F6DA899CF4071C03B359E",
+				"7D598C629BFF201C2CCEAAC4",
+				"51FB1A8D19B75303E01FABEA",
+				"04B90FF068AFCD7FA12A4993",
+				"26247E4759FECB66BA2E95BC",
+				"23FC7F6A9FDF68D9AEE1F0C7",
+				"23FCF98BC307A61684CA3EB2",
+				"558683AD6D967CF447016871",
+				"05529D7BAF9BE1F1AD75AA78",
+				"E10958942FB9C68A7591FF72",
+				"CD774F8C46B4685BA5E70E5A",
+				"8873151C067A966D8A2B0623",
+				"4A336913BC878F3EBDB852C5",
+				"E6FADD6F1D2EA8148EAB2FE9",
+			);
+			path = "VideoGoLite";
+			sourceTree = "<group>";
+		};
+		0D6E4079E36703EBD37C0072 = {
+			isa = "PBXGroup";
+			children = (
+				"F810A3947224DC074E90BB0D",
+				"0A3E27B8CA818264D75C8D81",
+			);
+			sourceTree = "<group>";
+		};
+		878A52FC5FF6A57D50B7B870 = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				"CEAA086255661D3F14CF844C",
+				"35BFBC94A55CB972455ECC8A",
+				"F0205DCA8C974E658585679F",
+				"C2273D400E49301FAAA7F2F9",
+				"CCFDC97F4A7302932E75992D",
+				"3FB0A0B071D8E0E74FFF7BF3",
+				"AE8ECCEBE7CEEA90101D6A31",
+				"E51BCF0D3FC21692590AB344",
+				"370B0D664E3F7528F4F2A4CF",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		41D311A605520FC7B8B9A980 = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				"D0ADC22F3C046CC76298F620",
+				"994B4F28A7B23594280251EE",
+				"FD57E9B16885BEBF76EEE08F",
+				"2AD14297D0783589E9830D3D",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E2AA269EB967A8853A258BFA = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6C7EFF6369083C8E1F2B1994 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "AccentColor";
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "1";
+				MARKETING_VERSION = "1.0.0";
+				GENERATE_INFOPLIST_FILE = "NO";
+				INFOPLIST_FILE = "VideoGoLite/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.videogolite.browser";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = "5.0";
+				IPHONEOS_DEPLOYMENT_TARGET = "16.0";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = "NO";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+			};
+			name = "Debug";
+		};
+		DD75E2CB1C510A828AC72D96 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "AccentColor";
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "1";
+				MARKETING_VERSION = "1.0.0";
+				GENERATE_INFOPLIST_FILE = "NO";
+				INFOPLIST_FILE = "VideoGoLite/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.videogolite.browser";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = "5.0";
+				IPHONEOS_DEPLOYMENT_TARGET = "16.0";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = "NO";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				SWIFT_COMPILATION_MODE = "wholemodule";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			};
+			name = "Release";
+		};
+		C5C73E6481A31CFC647F47AB = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				"6C7EFF6369083C8E1F2B1994",
+				"DD75E2CB1C510A828AC72D96",
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		73EBF6644258C120893E685D = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				SDKROOT = "iphoneos";
+				IPHONEOS_DEPLOYMENT_TARGET = "16.0";
+				CLANG_ENABLE_MODULES = "YES";
+				SWIFT_VERSION = "5.0";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+			};
+			name = "Debug";
+		};
+		0B0C687DF8B6B8DC790B519C = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				SDKROOT = "iphoneos";
+				IPHONEOS_DEPLOYMENT_TARGET = "16.0";
+				CLANG_ENABLE_MODULES = "YES";
+				SWIFT_VERSION = "5.0";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				SWIFT_COMPILATION_MODE = "wholemodule";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			};
+			name = "Release";
+		};
+		9879E227F5AD614B3D33074F = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				"73EBF6644258C120893E685D",
+				"0B0C687DF8B6B8DC790B519C",
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		34A04005BCAF206EEC990BD9 = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = "C5C73E6481A31CFC647F47AB";
+			buildPhases = (
+				"878A52FC5FF6A57D50B7B870",
+				"E2AA269EB967A8853A258BFA",
+				"41D311A605520FC7B8B9A980",
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "VideoGoLite";
+			productName = "VideoGoLite";
+			productReference = "A8792157CB4F27FB949C035F";
+			productType = "com.apple.product-type.application";
+		};
+		244210E48437B6556980A702 = {
+			isa = "PBXProject";
+			attributes = {
+				BuildIndependentTargetsInParallel = "YES";
+				LastSwiftUpdateCheck = "1500";
+				LastUpgradeCheck = "1500";
+				TargetAttributes = {
+					34A04005BCAF206EEC990BD9 = {
+						CreatedOnToolsVersion = "15.0";
+						SystemCapabilities = {
+							com.apple.BackgroundModes = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = "9879E227F5AD614B3D33074F";
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "en";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"en",
+				"Base",
+				"fr",
+				"ar",
+			);
+			mainGroup = "0D6E4079E36703EBD37C0072";
+			productRefGroup = "0A3E27B8CA818264D75C8D81";
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				"34A04005BCAF206EEC990BD9",
+			);
+		};
+	};
+	rootObject = 244210E48437B6556980A702;
+}

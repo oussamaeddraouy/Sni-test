@@ -1,0 +1,7 @@
+PASS: OpenStep project, source references, build phases and shared scheme
+PASS: JSON, XML property lists and 9 bundled rule structures
+PASS: 82 localization keys in all three languages
+PASS: 1024x1024 opaque RGB app icon
+PASS: IPA build script Bash syntax
+NOT TESTED: Swift compilation, simulator, device playback and signing (requires macOS/Xcode).
+PASS: Build script correctly refuses unsupported Linux build environment.

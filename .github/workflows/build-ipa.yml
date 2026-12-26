@@ -1,0 +1,29 @@
+name: Build VideoGo Lite IPA
+on:
+  workflow_dispatch:
+  push:
+    branches: [videogolite-build]
+
+permissions:
+  contents: read
+
+jobs:
+  ipa:
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Show Xcode version
+        run: xcodebuild -version
+      - name: Build and package unsigned IPA
+        run: bash scripts/build-ipa.sh
+      - name: Verify IPA package
+        run: unzip -tq dist/VideoGoLite.ipa
+      - name: Downloadable unsigned IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: VideoGoLite-unsigned-IPA
+          path: dist/VideoGoLite.ipa
+          if-no-files-found: error
+          retention-days: 7
